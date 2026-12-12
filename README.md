@@ -37,4 +37,4 @@ I build along the way.
 
 ## Connect
 
-[LinkedIn](your-link) · [GitHub](https://github.com/MahmudahAdeyemi)
+[LinkedIn](https://www.linkedin.com/in/mahmudah-adeyemi-05a520393/) · [GitHub](https://github.com/MahmudahAdeyemi)
