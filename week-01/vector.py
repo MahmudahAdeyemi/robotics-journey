@@ -25,14 +25,23 @@ class Vector():
         return Vector(a.x * k, a.y * k)
     def __rmul__(self, k):
         return self.scale(k)
+    def __eq__(a,b):
+        if not isinstance(other, Vector):
+            return False
+        return a.x == b.x and a.y == b.y
     
 if __name__ == "__main__":
-    a = Vector(2, 3)
-    b = Vector(4, -1)
-    print(a.add(b))           
-    print(Vector(3, 1).scale(-2))
-    print(Vector(3, 4).length())
-    print(a)
-    print(a + b) 
-    print(a * 2)  
-    print(2 * a)   
+    # a = Vector(2, 3)
+    # b = Vector(4, -1)
+    # print(a.add(b))           
+    # print(Vector(3, 1).scale(-2))
+    # print(Vector(3, 4).length())
+    # print(a)
+    # print(a + b) 
+    # print(a * 2)  
+    # print(2 * a)   
+    i = Vector(1, 0)
+    j = Vector(0, 1)
+    v = 3 * i + (-2) * j
+    print(v)                     # Vector(3, -2)
+    print(v == Vector(3, -2))    # True
