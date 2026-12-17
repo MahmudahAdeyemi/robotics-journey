@@ -26,7 +26,7 @@ class Vector():
     def __rmul__(self, k):
         return self.scale(k)
     def __eq__(a,b):
-        if not isinstance(other, Vector):
+        if not isinstance(b, Vector):
             return False
         return a.x == b.x and a.y == b.y
     
