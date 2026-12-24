@@ -12,3 +12,6 @@ if __name__ == "__main__":
     print(apply(shear, [1, 2])) 
     rotate_90 = [[0, 1], [-1, 0]]
     print(apply(rotate_90, [3, 2]))
+
+    print(apply(shear, apply(rotate_90, [1, 0])))  
+    print(apply(rotate_90, apply(shear, [1, 0])))
